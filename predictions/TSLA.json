@@ -1,51 +1,47 @@
 {
   "ticker": "TSLA",
-  "generated_at_utc": "2026-12-03T22:13:09.922417+00:00",
-  "last_known_date": "2026-12-02",
-  "last_known_price": 424.59,
-  "test_mae_return": 0.05454,
+  "generated_at_utc": "2026-12-04T11:37:41.480535+00:00",
+  "last_known_date": "2026-12-03",
+  "last_known_price": 424.76,
+  "test_mae_return": 0.05414,
   "forecast": [
     {
-      "date": "2026-12-03",
-      "day": 1,
-      "predicted_price": 424.33,
-      "predicted_return_pct": -0.06,
-      "change_from_last_pct": -0.06
-    },
-    {
       "date": "2026-12-04",
-      "day": 2,
-      "predicted_price": 425.65,
-      "predicted_return_pct": 0.31,
-      "change_from_last_pct": 0.25
+      "day": 1,
+      "predicted_price": 425.57,
+      "predicted_return_pct": 0.191,
+      "change_from_last_pct": 0.19
     },
     {
       "date": "2026-12-07",
-      "day": 3,
-      "predicted_price": 425.04,
-      "predicted_return_pct": -0.144,
-      "change_from_last_pct": 0.11
+      "day": 2,
+      "predicted_price": 425.83,
+      "predicted_return_pct": 0.06,
+      "change_from_last_pct": 0.25
     },
     {
       "date": "2026-12-08",
-      "day": 4,
-      "predicted_price": 426.2,
-      "predicted_return_pct": 0.272,
-      "change_from_last_pct": 0.38
+      "day": 3,
+      "predicted_price": 425.34,
+      "predicted_return_pct": -0.113,
+      "change_from_last_pct": 0.14
     },
     {
       "date": "2026-12-09",
+      "day": 4,
+      "predicted_price": 425.56,
+      "predicted_return_pct": 0.051,
+      "change_from_last_pct": 0.19
+    },
+    {
+      "date": "2026-12-10",
       "day": 5,
-      "predicted_price": 424.08,
-      "predicted_return_pct": -0.497,
-      "change_from_last_pct": -0.12
+      "predicted_price": 425.33,
+      "predicted_return_pct": -0.054,
+      "change_from_last_pct": 0.13
     }
   ],
   "recent_history": [
-    {
-      "date": "2026-10-21",
-      "close": 386.47
-    },
     {
       "date": "2026-10-22",
       "close": 374.58
@@ -161,6 +157,10 @@
     {
       "date": "2026-12-02",
       "close": 424.59
+    },
+    {
+      "date": "2026-12-03",
+      "close": 424.76
     }
   ]
 }
