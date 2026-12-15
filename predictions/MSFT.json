@@ -1,51 +1,47 @@
 {
   "ticker": "MSFT",
-  "generated_at_utc": "2026-12-12T12:25:28.899153+00:00",
-  "last_known_date": "2026-12-11",
-  "last_known_price": 439.91,
-  "test_mae_return": 0.04495,
+  "generated_at_utc": "2026-12-15T16:57:42.616528+00:00",
+  "last_known_date": "2026-12-14",
+  "last_known_price": 428.19,
+  "test_mae_return": 0.0448,
   "forecast": [
     {
-      "date": "2026-12-14",
-      "day": 1,
-      "predicted_price": 439.71,
-      "predicted_return_pct": -0.044,
-      "change_from_last_pct": -0.04
-    },
-    {
       "date": "2026-12-15",
-      "day": 2,
-      "predicted_price": 439.41,
-      "predicted_return_pct": -0.069,
-      "change_from_last_pct": -0.11
+      "day": 1,
+      "predicted_price": 427.69,
+      "predicted_return_pct": -0.117,
+      "change_from_last_pct": -0.12
     },
     {
       "date": "2026-12-16",
-      "day": 3,
-      "predicted_price": 439.19,
-      "predicted_return_pct": -0.05,
-      "change_from_last_pct": -0.16
+      "day": 2,
+      "predicted_price": 427.37,
+      "predicted_return_pct": -0.074,
+      "change_from_last_pct": -0.19
     },
     {
       "date": "2026-12-17",
-      "day": 4,
-      "predicted_price": 438.99,
-      "predicted_return_pct": -0.045,
+      "day": 3,
+      "predicted_price": 427.28,
+      "predicted_return_pct": -0.022,
       "change_from_last_pct": -0.21
     },
     {
       "date": "2026-12-18",
+      "day": 4,
+      "predicted_price": 427.39,
+      "predicted_return_pct": 0.026,
+      "change_from_last_pct": -0.19
+    },
+    {
+      "date": "2026-12-21",
       "day": 5,
-      "predicted_price": 438.85,
-      "predicted_return_pct": -0.034,
+      "predicted_price": 427.16,
+      "predicted_return_pct": -0.053,
       "change_from_last_pct": -0.24
     }
   ],
   "recent_history": [
-    {
-      "date": "2026-10-30",
-      "close": 520.9
-    },
     {
       "date": "2026-11-02",
       "close": 506.14
@@ -161,6 +157,10 @@
     {
       "date": "2026-12-11",
       "close": 439.91
+    },
+    {
+      "date": "2026-12-14",
+      "close": 428.19
     }
   ]
 }
