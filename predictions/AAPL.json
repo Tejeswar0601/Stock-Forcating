@@ -1,51 +1,47 @@
 {
   "ticker": "AAPL",
-  "generated_at_utc": "2026-12-17T03:24:33.734888+00:00",
-  "last_known_date": "2026-12-16",
-  "last_known_price": 326.57,
+  "generated_at_utc": "2026-12-18T02:33:35.850593+00:00",
+  "last_known_date": "2026-12-17",
+  "last_known_price": 328.73,
   "test_mae_return": 0.04434,
   "forecast": [
     {
-      "date": "2026-12-17",
-      "day": 1,
-      "predicted_price": 326.1,
-      "predicted_return_pct": -0.144,
-      "change_from_last_pct": -0.14
-    },
-    {
       "date": "2026-12-18",
-      "day": 2,
-      "predicted_price": 325.73,
-      "predicted_return_pct": -0.113,
-      "change_from_last_pct": -0.26
+      "day": 1,
+      "predicted_price": 328.35,
+      "predicted_return_pct": -0.116,
+      "change_from_last_pct": -0.12
     },
     {
       "date": "2026-12-21",
-      "day": 3,
-      "predicted_price": 325.39,
-      "predicted_return_pct": -0.105,
-      "change_from_last_pct": -0.36
+      "day": 2,
+      "predicted_price": 328.0,
+      "predicted_return_pct": -0.107,
+      "change_from_last_pct": -0.22
     },
     {
       "date": "2026-12-22",
-      "day": 4,
-      "predicted_price": 325.03,
-      "predicted_return_pct": -0.109,
-      "change_from_last_pct": -0.47
+      "day": 3,
+      "predicted_price": 327.86,
+      "predicted_return_pct": -0.041,
+      "change_from_last_pct": -0.26
     },
     {
       "date": "2026-12-23",
+      "day": 4,
+      "predicted_price": 327.6,
+      "predicted_return_pct": -0.08,
+      "change_from_last_pct": -0.34
+    },
+    {
+      "date": "2026-12-24",
       "day": 5,
-      "predicted_price": 324.8,
-      "predicted_return_pct": -0.073,
-      "change_from_last_pct": -0.54
+      "predicted_price": 327.17,
+      "predicted_return_pct": -0.131,
+      "change_from_last_pct": -0.47
     }
   ],
   "recent_history": [
-    {
-      "date": "2026-11-04",
-      "close": 349.24
-    },
     {
       "date": "2026-11-05",
       "close": 343.91
@@ -161,6 +157,10 @@
     {
       "date": "2026-12-16",
       "close": 326.57
+    },
+    {
+      "date": "2026-12-17",
+      "close": 328.73
     }
   ]
 }
