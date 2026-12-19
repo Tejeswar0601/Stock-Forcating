@@ -1,44 +1,44 @@
 {
   "ticker": "MSFT",
-  "generated_at_utc": "2026-12-18T02:35:27.036050+00:00",
+  "generated_at_utc": "2026-12-19T02:29:04.016545+00:00",
   "last_known_date": "2026-12-17",
   "last_known_price": 439.2,
-  "test_mae_return": 0.04508,
+  "test_mae_return": 0.04547,
   "forecast": [
     {
       "date": "2026-12-18",
       "day": 1,
-      "predicted_price": 439.2,
-      "predicted_return_pct": 0.0,
-      "change_from_last_pct": 0.0
+      "predicted_price": 439.27,
+      "predicted_return_pct": 0.016,
+      "change_from_last_pct": 0.02
     },
     {
       "date": "2026-12-21",
       "day": 2,
-      "predicted_price": 438.31,
-      "predicted_return_pct": -0.204,
-      "change_from_last_pct": -0.2
+      "predicted_price": 439.0,
+      "predicted_return_pct": -0.061,
+      "change_from_last_pct": -0.04
     },
     {
       "date": "2026-12-22",
       "day": 3,
-      "predicted_price": 438.41,
-      "predicted_return_pct": 0.024,
-      "change_from_last_pct": -0.18
+      "predicted_price": 439.36,
+      "predicted_return_pct": 0.082,
+      "change_from_last_pct": 0.04
     },
     {
       "date": "2026-12-23",
       "day": 4,
-      "predicted_price": 438.38,
-      "predicted_return_pct": -0.006,
-      "change_from_last_pct": -0.19
+      "predicted_price": 439.4,
+      "predicted_return_pct": 0.01,
+      "change_from_last_pct": 0.05
     },
     {
       "date": "2026-12-24",
       "day": 5,
-      "predicted_price": 438.38,
-      "predicted_return_pct": -0.001,
-      "change_from_last_pct": -0.19
+      "predicted_price": 438.71,
+      "predicted_return_pct": -0.159,
+      "change_from_last_pct": -0.11
     }
   ],
   "recent_history": [
