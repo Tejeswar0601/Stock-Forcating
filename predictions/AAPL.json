@@ -1,44 +1,44 @@
 {
   "ticker": "AAPL",
-  "generated_at_utc": "2026-12-22T04:01:06.613365+00:00",
+  "generated_at_utc": "2026-12-23T03:29:00.038433+00:00",
   "last_known_date": "2026-12-21",
   "last_known_price": 342.01,
-  "test_mae_return": 0.04442,
+  "test_mae_return": 0.0443,
   "forecast": [
     {
       "date": "2026-12-22",
       "day": 1,
-      "predicted_price": 341.39,
-      "predicted_return_pct": -0.181,
-      "change_from_last_pct": -0.18
+      "predicted_price": 341.56,
+      "predicted_return_pct": -0.133,
+      "change_from_last_pct": -0.13
     },
     {
       "date": "2026-12-23",
       "day": 2,
-      "predicted_price": 340.53,
-      "predicted_return_pct": -0.254,
-      "change_from_last_pct": -0.43
+      "predicted_price": 340.72,
+      "predicted_return_pct": -0.244,
+      "change_from_last_pct": -0.38
     },
     {
       "date": "2026-12-24",
       "day": 3,
-      "predicted_price": 339.7,
-      "predicted_return_pct": -0.242,
-      "change_from_last_pct": -0.68
+      "predicted_price": 339.95,
+      "predicted_return_pct": -0.228,
+      "change_from_last_pct": -0.6
     },
     {
       "date": "2026-12-25",
       "day": 4,
-      "predicted_price": 339.04,
-      "predicted_return_pct": -0.195,
-      "change_from_last_pct": -0.87
+      "predicted_price": 339.23,
+      "predicted_return_pct": -0.21,
+      "change_from_last_pct": -0.81
     },
     {
       "date": "2026-12-28",
       "day": 5,
-      "predicted_price": 338.16,
-      "predicted_return_pct": -0.258,
-      "change_from_last_pct": -1.12
+      "predicted_price": 338.89,
+      "predicted_return_pct": -0.101,
+      "change_from_last_pct": -0.91
     }
   ],
   "recent_history": [
