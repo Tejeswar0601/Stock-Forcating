@@ -1,44 +1,44 @@
 {
   "ticker": "TSLA",
-  "generated_at_utc": "2027-01-01T03:54:35.125956+00:00",
+  "generated_at_utc": "2027-01-02T03:37:02.461278+00:00",
   "last_known_date": "2026-12-31",
   "last_known_price": 389.99,
-  "test_mae_return": 0.05299,
+  "test_mae_return": 0.05304,
   "forecast": [
     {
       "date": "2027-01-01",
       "day": 1,
-      "predicted_price": 390.71,
-      "predicted_return_pct": 0.184,
-      "change_from_last_pct": 0.18
+      "predicted_price": 390.63,
+      "predicted_return_pct": 0.164,
+      "change_from_last_pct": 0.16
     },
     {
       "date": "2027-01-04",
       "day": 2,
-      "predicted_price": 391.55,
-      "predicted_return_pct": 0.215,
-      "change_from_last_pct": 0.4
+      "predicted_price": 391.92,
+      "predicted_return_pct": 0.331,
+      "change_from_last_pct": 0.5
     },
     {
       "date": "2027-01-05",
       "day": 3,
-      "predicted_price": 392.09,
-      "predicted_return_pct": 0.139,
-      "change_from_last_pct": 0.54
+      "predicted_price": 391.59,
+      "predicted_return_pct": -0.084,
+      "change_from_last_pct": 0.41
     },
     {
       "date": "2027-01-06",
       "day": 4,
-      "predicted_price": 393.99,
-      "predicted_return_pct": 0.484,
-      "change_from_last_pct": 1.03
+      "predicted_price": 391.68,
+      "predicted_return_pct": 0.021,
+      "change_from_last_pct": 0.43
     },
     {
       "date": "2027-01-07",
       "day": 5,
-      "predicted_price": 394.29,
-      "predicted_return_pct": 0.075,
-      "change_from_last_pct": 1.1
+      "predicted_price": 391.61,
+      "predicted_return_pct": -0.017,
+      "change_from_last_pct": 0.42
     }
   ],
   "recent_history": [
